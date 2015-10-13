@@ -13,6 +13,17 @@ Até a presente versão do plug-in, é possível tornar acessível elementos com
 * Tabelas;
 * Formulários.
 
+Instalação:
+
+Para começar a utilizar o plugin, incluir no código fonte do projeto os seguintes arquivos:
+
+`<script src="//code.jquery.com/jquery-1.11.3.min.js"></script>`
+
+`<script type="text/javascript" src="//www.pablobizzi.com/plugin_acessivel/plugin.js"></script>`
+
+Como alternativa, o plugin pode ser baixado diretamente do GitHub e importado no projeto para funcionamento Offline.
+
+Agora você pode verificar como tornar acessível os elementos mapeados no plugin.
 
 Elementos genéricos:
 
